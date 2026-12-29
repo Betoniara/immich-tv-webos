@@ -182,11 +182,3 @@ Immich TV is an unofficial, third-party client. It is not affiliated with or end
 ## 📄 License
 
 MIT © [Quentin Jean-Amans](https://github.com/Seeky91). See [LICENSE](LICENSE).
-
-## 💸 Support
-
-If Immich TV is useful to you, you can leave a tip in Bitcoin — entirely optional, the project is and will remain free and open-source.
-
-```
-bc1qvxczfmurlglff6zmkgysnxy2yglvwspalcd373
-```
